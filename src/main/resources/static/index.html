@@ -1,0 +1,497 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReviewParser — анализ отзывов</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #202124;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: min(900px, calc(100% - 32px));
+            margin: 90px auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            color: #777;
+            font-size: 15px;
+        }
+
+        .search {
+            display: flex;
+            gap: 12px;
+        }
+
+        .search input {
+            flex: 1;
+            min-width: 0;
+            padding: 17px 20px;
+            border: 1px solid #dedede;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .search input:focus {
+            border-color: #777;
+        }
+
+        button {
+            padding: 0 28px;
+            border: none;
+            border-radius: 10px;
+            background: #222;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #444;
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .message {
+            text-align: center;
+            margin: 22px 0;
+            color: #777;
+            font-size: 14px;
+        }
+
+        .results {
+            display: none;
+            margin-top: 35px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card,
+        .panel {
+            border: 1px solid #e8e8e8;
+            border-radius: 12px;
+            background: #fff;
+        }
+
+        .stat-card {
+            padding: 22px;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 7px;
+        }
+
+        .stat-label {
+            color: #888;
+            font-size: 13px;
+        }
+
+        .panel {
+            padding: 24px;
+            margin-bottom: 18px;
+        }
+
+        .panel h2 {
+            font-size: 19px;
+            margin: 0 0 18px;
+        }
+
+        .summary-placeholder {
+            color: #888;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .review {
+            padding: 18px 0;
+            border-top: 1px solid #eeeeee;
+        }
+
+        .review:first-child {
+            border-top: none;
+            padding-top: 0;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .author {
+            font-weight: 600;
+        }
+
+        .rating {
+            color: #d49b27;
+            white-space: nowrap;
+        }
+
+        .review-text {
+            color: #444;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        .review-date {
+            margin-top: 10px;
+            color: #999;
+            font-size: 12px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin-top: 45px;
+            }
+
+            .header h1 {
+                font-size: 27px;
+            }
+
+            .search {
+                flex-direction: column;
+            }
+
+            .search button {
+                padding: 16px;
+            }
+
+            .stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .panel {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <header class="header">
+        <h1>Найди свой отзыв</h1>
+        <p>Соберите и проанализируйте отзывы о товаре</p>
+    </header>
+
+    <form class="search" id="searchForm">
+        <input
+            type="url"
+            id="productUrl"
+            placeholder="Вставьте ссылку на товар Wildberries"
+            required
+        >
+        <button type="submit" id="searchButton">Найти</button>
+    </form>
+
+    <div class="message" id="message"></div>
+
+    <section class="results" id="results">
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value" id="reviewsCount">0</div>
+                <div class="stat-label">Собрано отзывов</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-value" id="averageRating">—</div>
+                <div class="stat-label">Средний рейтинг</div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Сводка Wildberries</h2>
+            <div class="summary-placeholder" id="summary">
+                Получение готовой сводки Wildberries будет подключено
+                отдельным этапом.
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Отзывы покупателей</h2>
+            <div id="reviewsList"></div>
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+    const searchForm = document.getElementById("searchForm");
+    const productUrlInput = document.getElementById("productUrl");
+    const searchButton = document.getElementById("searchButton");
+    const message = document.getElementById("message");
+    const results = document.getElementById("results");
+    const reviewsList = document.getElementById("reviewsList");
+
+    function sleep(ms) {
+        return new Promise(resolve => setTimeout(resolve, ms));
+    }
+
+    function validateProductUrl(value) {
+        let url;
+
+        try {
+            url = new URL(value);
+        } catch {
+            throw new Error("Введите корректную ссылку на товар.");
+        }
+
+        const host = url.hostname.toLowerCase();
+
+        if (
+            host !== "wildberries.ru" &&
+            !host.endsWith(".wildberries.ru")
+        ) {
+            throw new Error("Пожалуйста, укажите ссылку на Wildberries.");
+        }
+
+        if (!/^\/catalog\/\d+(\/|$)/.test(url.pathname)) {
+            throw new Error("В ссылке не удалось определить артикул товара.");
+        }
+
+        return url.toString();
+    }
+
+    async function request(url, options = {}) {
+        let response;
+
+        try {
+            response = await fetch(url, options);
+        } catch {
+            throw new Error("Не удалось подключиться к серверу.");
+        }
+
+        const responseText = await response.text();
+
+        let data;
+
+        try {
+            data = responseText ? JSON.parse(responseText) : null;
+        } catch {
+            throw new Error(
+                "Сервер вернул некорректный ответ. HTTP " + response.status
+            );
+        }
+
+        if (!response.ok) {
+            throw new Error(
+                data?.message ||
+                data?.error ||
+                "Ошибка сервера: HTTP " + response.status
+            );
+        }
+
+        return data;
+    }
+
+    async function waitForCompletion(jobId) {
+        for (let attempt = 0; attempt < 90; attempt++) {
+            await sleep(2000);
+
+            const job = await request(`/api/parsing/${jobId}`);
+
+            if (
+                job.status === "COMPLETED" ||
+                job.status === "PARTIALLY_COMPLETED"
+            ) {
+                return job;
+            }
+
+            if (job.status === "FAILED") {
+                throw new Error(
+                    job.errorMessage || "Не удалось выполнить парсинг."
+                );
+            }
+
+            message.textContent =
+                "Собираем отзывы... Статус: " + job.status;
+        }
+
+        throw new Error("Время ожидания парсинга истекло.");
+    }
+
+    function renderReviews(reviews) {
+        reviewsList.innerHTML = "";
+
+        if (!reviews.length) {
+            reviewsList.textContent = "Отзывы не найдены.";
+            return;
+        }
+
+        for (const review of reviews) {
+            const item = document.createElement("article");
+            item.className = "review";
+
+            const header = document.createElement("div");
+            header.className = "review-header";
+
+            const author = document.createElement("div");
+            author.className = "author";
+            author.textContent = review.author || "Покупатель";
+
+            const rating = document.createElement("div");
+            rating.className = "rating";
+            rating.textContent =
+                typeof review.rating === "number" &&
+                review.rating >= 1 &&
+                review.rating <= 5
+                    ? "★".repeat(review.rating) +
+                      "☆".repeat(5 - review.rating)
+                    : "Нет оценки";
+
+            header.append(author, rating);
+
+            const text = document.createElement("div");
+            text.className = "review-text";
+            text.textContent =
+                review.text || "Текст отзыва отсутствует.";
+
+            const date = document.createElement("div");
+            date.className = "review-date";
+            date.textContent = review.reviewDate
+                ? new Date(review.reviewDate).toLocaleDateString("ru-RU")
+                : "";
+
+            item.append(header, text, date);
+            reviewsList.appendChild(item);
+        }
+    }
+
+    function renderStats(reviews) {
+        document.getElementById("reviewsCount").textContent =
+            reviews.length;
+
+        const ratings = reviews
+            .map(review => review.rating)
+            .filter(rating =>
+                typeof rating === "number" &&
+                rating >= 1 &&
+                rating <= 5
+            );
+
+        const average = ratings.length
+            ? ratings.reduce((sum, rating) => sum + rating, 0) /
+              ratings.length
+            : null;
+
+        document.getElementById("averageRating").textContent =
+            average === null ? "—" : average.toFixed(1);
+    }
+
+    searchForm.addEventListener("submit", async event => {
+        event.preventDefault();
+
+        results.style.display = "none";
+        reviewsList.innerHTML = "";
+        searchButton.disabled = true;
+        message.textContent = "Проверяем ссылку...";
+
+        try {
+            const productUrl = validateProductUrl(
+                productUrlInput.value.trim()
+            );
+
+            message.textContent =
+                "Создаём задачу парсинга...";
+
+            const job = await request("/api/parsing/wildberries", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    productUrl: productUrl
+                })
+            });
+
+            if (!job || !job.id) {
+                throw new Error(
+                    "Сервер не вернул идентификатор задачи парсинга."
+                );
+            }
+
+            message.textContent =
+                "Задача №" + job.id + " создана. Собираем отзывы...";
+
+            const completedJob = await waitForCompletion(job.id);
+
+            message.textContent = "Загрузка результатов...";
+
+            const reviews = await request(
+                `/api/parsing/${job.id}/reviews?sortBy=date&direction=desc`
+            );
+
+            if (!Array.isArray(reviews)) {
+                throw new Error(
+                    "Сервер вернул некорректный список отзывов."
+                );
+            }
+
+            renderStats(reviews);
+            renderReviews(reviews);
+
+            results.style.display = "block";
+
+            if (completedJob.status === "PARTIALLY_COMPLETED") {
+                message.textContent =
+                    `Задача №${job.id} завершена частично. ` +
+                    `Собрано отзывов: ${reviews.length}.`;
+            } else {
+                message.textContent =
+                    `Готово. Задача №${job.id} завершена. ` +
+                    `Собрано отзывов: ${reviews.length}.`;
+            }
+
+        } catch (error) {
+            message.textContent = error.message;
+        } finally {
+            searchButton.disabled = false;
+        }
+    });
+</script>
+
+</body>
+</html>
+```
