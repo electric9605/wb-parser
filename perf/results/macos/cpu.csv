@@ -1,0 +1,3 @@
+variant,process_cpu_s,jfr_worker_samples,jfr_persist_samples,visualvm_persist_self_us,visualvm_persist_total_us
+before,16.178459,78,36,31011,6657927
+after,12.083767,54,23,0,1494215

@@ -1,0 +1,7 @@
+variant,scope,total,RUNNABLE,WAITING,TIMED_WAITING,BLOCKED
+before,actuator_all,56,16,26,14,0
+before,actuator_workers,4,2,2,0,0
+before,jcmd_workers,4,2,2,0,0
+after,actuator_all,53,14,26,13,0
+after,actuator_workers,4,0,4,0,0
+after,jcmd_workers,4,0,4,0,0

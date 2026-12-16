@@ -1,0 +1,4 @@
+scenario,services,spans,outcome,post_status,fixture_status,post_us,job_us,fetch_us,map_us,persist_us
+1,2,10,COMPLETED,202,200,218161,498040,394575,3018,82919
+2,2,10,COMPLETED,202,200,2084,50529,5957,1632,40364
+3,2,7,FAILED,202,503,7660,27898,21821,,

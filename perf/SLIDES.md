@@ -1,6 +1,6 @@
-# Производительность парсера отзывов Wildberries
+# Производительность парсера отзывов Wildberries: Linux, архив
 
-[Итоговый отчёт](REPORT.md) · [Результаты JMeter](results/jmeter.csv)
+[Отчёт Linux](LINUX.md) · [Результаты JMeter на Linux](results/jmeter.csv) · [Основная презентация по MacBook](PRESENTATION.md)
 
 ![Слайд 1](slides/1.png)
 

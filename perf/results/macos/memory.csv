@@ -1,0 +1,15 @@
+variant,source,metric_or_class,instances,bytes
+before,Micrometer,allocated,,5201985528
+before,VisualVM shallow,byte[],126654,8723032
+before,VisualVM shallow,org.h2.value.Value[],155356,4183160
+before,VisualVM shallow,org.h2.result.Sparse,102800,4112000
+before,VisualVM shallow,org.h2.result.SimpleRowValue,102915,3293280
+before,VisualVM shallow,java.lang.String,121846,2924304
+before,VisualVM shallow,com.example.parser.model.Review,0,0
+after,Micrometer,allocated,,2589982720
+after,VisualVM shallow,byte[],127336,8805960
+after,VisualVM shallow,org.h2.value.Value[],156056,4248456
+after,VisualVM shallow,org.h2.result.Sparse,102800,4112000
+after,VisualVM shallow,org.h2.result.SimpleRowValue,102914,3293248
+after,VisualVM shallow,java.lang.String,122510,2940240
+after,VisualVM shallow,com.example.parser.model.Review,100,6400
