@@ -1,0 +1,679 @@
+# HELP application_ready_time_seconds Time taken for the application to be ready to service requests
+# TYPE application_ready_time_seconds gauge
+application_ready_time_seconds{main_application_class="com.example.parser.ParserApplication",variant="after"} 5.655
+# HELP application_started_time_seconds Time taken to start the application
+# TYPE application_started_time_seconds gauge
+application_started_time_seconds{main_application_class="com.example.parser.ParserApplication",variant="after"} 5.649
+# HELP disk_free_bytes Usable space for path
+# TYPE disk_free_bytes gauge
+disk_free_bytes{path="<workdir>/.",variant="after"} 1.6542339072E10
+# HELP disk_total_bytes Total space for path
+# TYPE disk_total_bytes gauge
+disk_total_bytes{path="<workdir>/.",variant="after"} 2.0957446144E10
+# HELP executor_active_threads The approximate number of threads that are actively executing tasks
+# TYPE executor_active_threads gauge
+executor_active_threads{name="taskScheduler",variant="after"} 0.0
+# HELP executor_completed_tasks_total The approximate total number of tasks that have completed execution
+# TYPE executor_completed_tasks_total counter
+executor_completed_tasks_total{name="taskScheduler",variant="after"} 1.0
+# HELP executor_pool_core_threads The core number of threads for the pool
+# TYPE executor_pool_core_threads gauge
+executor_pool_core_threads{name="taskScheduler",variant="after"} 1.0
+# HELP executor_pool_max_threads The maximum allowed number of threads in the pool
+# TYPE executor_pool_max_threads gauge
+executor_pool_max_threads{name="taskScheduler",variant="after"} 2.147483647E9
+# HELP executor_pool_size_threads The current number of threads in the pool
+# TYPE executor_pool_size_threads gauge
+executor_pool_size_threads{name="taskScheduler",variant="after"} 1.0
+# HELP executor_queue_remaining_tasks The number of additional elements that this queue can ideally accept without blocking
+# TYPE executor_queue_remaining_tasks gauge
+executor_queue_remaining_tasks{name="taskScheduler",variant="after"} 2.147483647E9
+# HELP executor_queued_tasks The approximate number of tasks that are queued for execution
+# TYPE executor_queued_tasks gauge
+executor_queued_tasks{name="taskScheduler",variant="after"} 1.0
+# HELP hikaricp_connections Total connections
+# TYPE hikaricp_connections gauge
+hikaricp_connections{pool="HikariPool-1",variant="after"} 10.0
+# HELP hikaricp_connections_acquire_seconds Connection acquire time
+# TYPE hikaricp_connections_acquire_seconds summary
+hikaricp_connections_acquire_seconds_count{pool="HikariPool-1",variant="after"} 243
+hikaricp_connections_acquire_seconds_sum{pool="HikariPool-1",variant="after"} 0.002580062
+# HELP hikaricp_connections_acquire_seconds_max Connection acquire time
+# TYPE hikaricp_connections_acquire_seconds_max gauge
+hikaricp_connections_acquire_seconds_max{pool="HikariPool-1",variant="after"} 3.47838E-4
+# HELP hikaricp_connections_active Active connections
+# TYPE hikaricp_connections_active gauge
+hikaricp_connections_active{pool="HikariPool-1",variant="after"} 0.0
+# HELP hikaricp_connections_creation_seconds Connection creation time
+# TYPE hikaricp_connections_creation_seconds summary
+hikaricp_connections_creation_seconds_count{pool="HikariPool-1",variant="after"} 0
+hikaricp_connections_creation_seconds_sum{pool="HikariPool-1",variant="after"} 0.0
+# HELP hikaricp_connections_creation_seconds_max Connection creation time
+# TYPE hikaricp_connections_creation_seconds_max gauge
+hikaricp_connections_creation_seconds_max{pool="HikariPool-1",variant="after"} 0.0
+# HELP hikaricp_connections_idle Idle connections
+# TYPE hikaricp_connections_idle gauge
+hikaricp_connections_idle{pool="HikariPool-1",variant="after"} 10.0
+# HELP hikaricp_connections_max Max connections
+# TYPE hikaricp_connections_max gauge
+hikaricp_connections_max{pool="HikariPool-1",variant="after"} 10.0
+# HELP hikaricp_connections_min Min connections
+# TYPE hikaricp_connections_min gauge
+hikaricp_connections_min{pool="HikariPool-1",variant="after"} 10.0
+# HELP hikaricp_connections_pending Pending threads
+# TYPE hikaricp_connections_pending gauge
+hikaricp_connections_pending{pool="HikariPool-1",variant="after"} 0.0
+# HELP hikaricp_connections_timeout_total Connection timeout total count
+# TYPE hikaricp_connections_timeout_total counter
+hikaricp_connections_timeout_total{pool="HikariPool-1",variant="after"} 0.0
+# HELP hikaricp_connections_usage_seconds Connection usage time
+# TYPE hikaricp_connections_usage_seconds summary
+hikaricp_connections_usage_seconds_count{pool="HikariPool-1",variant="after"} 243
+hikaricp_connections_usage_seconds_sum{pool="HikariPool-1",variant="after"} 3.255
+# HELP hikaricp_connections_usage_seconds_max Connection usage time
+# TYPE hikaricp_connections_usage_seconds_max gauge
+hikaricp_connections_usage_seconds_max{pool="HikariPool-1",variant="after"} 0.215
+# HELP http_server_requests_active_seconds
+# TYPE http_server_requests_active_seconds histogram
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="120.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="+Inf"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="120.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after",le="+Inf"} 0
+# HELP http_server_requests_active_seconds_gcount
+# TYPE http_server_requests_active_seconds_gcount gauge
+http_server_requests_active_seconds_gcount{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after"} 0
+http_server_requests_active_seconds_gcount{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after"} 0
+# HELP http_server_requests_active_seconds_gsum
+# TYPE http_server_requests_active_seconds_gsum gauge
+http_server_requests_active_seconds_gsum{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after"} 0.0
+http_server_requests_active_seconds_gsum{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after"} 0.0
+# HELP http_server_requests_active_seconds_max
+# TYPE http_server_requests_active_seconds_max gauge
+http_server_requests_active_seconds_max{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after"} 0.0
+http_server_requests_active_seconds_max{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",variant="after"} 0.0
+# HELP http_server_requests_seconds
+# TYPE http_server_requests_seconds histogram
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.001398101"} 2
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.001747626"} 6
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.002097151"} 7
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.002446676"} 13
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.002796201"} 18
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.003145726"} 23
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.003495251"} 26
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.003844776"} 28
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.004194304"} 28
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.005592405"} 39
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.006990506"} 45
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.008388607"} 46
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.009786708"} 46
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.011184809"} 46
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.01258291"} 46
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.013981011"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.015379112"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.016777216"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.022369621"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.027962026"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.033554431"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.039146836"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.044739241"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.050331646"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.055924051"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.061516456"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.067108864"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.089478485"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.111848106"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.134217727"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.156587348"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.178956969"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.20132659"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.223696211"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.246065832"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.268435456"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.357913941"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.447392426"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.536870911"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.626349396"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.715827881"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.805306366"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.894784851"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="0.984263336"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="1.073741824"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="1.431655765"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="1.789569706"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="2.147483647"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="2.505397588"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="2.863311529"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="3.22122547"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="3.579139411"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="3.937053352"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="4.294967296"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="5.726623061"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="7.158278826"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="8.589934591"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="10.021590356"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="11.453246121"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="12.884901886"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="14.316557651"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="15.748213416"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="17.179869184"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="22.906492245"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="28.633115306"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="30.0"} 47
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after",le="+Inf"} 47
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after"} 47
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after"} 0.182424526
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.006990506"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.008388607"} 4
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.009786708"} 8
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.011184809"} 12
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.01258291"} 16
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.013981011"} 16
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.015379112"} 17
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.016777216"} 18
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.022369621"} 23
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.027962026"} 26
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.033554431"} 27
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.039146836"} 27
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.044739241"} 28
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.050331646"} 29
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.055924051"} 29
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.061516456"} 29
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.067108864"} 29
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.089478485"} 29
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.111848106"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.134217727"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.156587348"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.178956969"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.20132659"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.223696211"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.246065832"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.268435456"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.357913941"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.447392426"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.536870911"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.626349396"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.715827881"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.805306366"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.894784851"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="0.984263336"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="1.073741824"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="1.431655765"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="1.789569706"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="2.147483647"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="2.505397588"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="2.863311529"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="3.22122547"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="3.579139411"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="3.937053352"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="4.294967296"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="5.726623061"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="7.158278826"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="8.589934591"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="10.021590356"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="11.453246121"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="12.884901886"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="14.316557651"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="15.748213416"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="17.179869184"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="22.906492245"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="28.633115306"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="30.0"} 33
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after",le="+Inf"} 33
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after"} 33
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after"} 0.870287404
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.002446676"} 2
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.002796201"} 2
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.003145726"} 4
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.003495251"} 5
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.003844776"} 5
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.004194304"} 7
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.005592405"} 15
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.006990506"} 23
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.008388607"} 25
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.009786708"} 27
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.011184809"} 28
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.01258291"} 29
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.013981011"} 30
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.015379112"} 30
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.016777216"} 30
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.022369621"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.027962026"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.033554431"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.039146836"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.044739241"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.050331646"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.055924051"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.061516456"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.067108864"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.089478485"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.111848106"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.134217727"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.156587348"} 31
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.178956969"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.20132659"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.223696211"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.246065832"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.268435456"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.357913941"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.447392426"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.536870911"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.626349396"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.715827881"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.805306366"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.894784851"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="0.984263336"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="1.073741824"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="1.431655765"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="1.789569706"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="2.147483647"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="2.505397588"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="2.863311529"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="3.22122547"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="3.579139411"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="3.937053352"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="4.294967296"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="5.726623061"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="7.158278826"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="8.589934591"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="10.021590356"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="11.453246121"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="12.884901886"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="14.316557651"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="15.748213416"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="17.179869184"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="22.906492245"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="28.633115306"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="30.0"} 32
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after",le="+Inf"} 32
+http_server_requests_seconds_count{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after"} 32
+http_server_requests_seconds_sum{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after"} 0.369624163
+# HELP http_server_requests_seconds_max
+# TYPE http_server_requests_seconds_max gauge
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}",variant="after"} 0.013299418
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/api/parsing/{jobId}/reviews",variant="after"} 0.106077083
+http_server_requests_seconds_max{error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/api/parsing/wildberries",variant="after"} 0.168787854
+# HELP jdbc_connections_active Current number of active connections that have been allocated from the data source.
+# TYPE jdbc_connections_active gauge
+jdbc_connections_active{name="dataSource",variant="after"} 0.0
+# HELP jdbc_connections_idle Number of established but idle connections.
+# TYPE jdbc_connections_idle gauge
+jdbc_connections_idle{name="dataSource",variant="after"} 10.0
+# HELP jdbc_connections_max Maximum number of active connections that can be allocated at the same time.
+# TYPE jdbc_connections_max gauge
+jdbc_connections_max{name="dataSource",variant="after"} 10.0
+# HELP jdbc_connections_min Minimum number of idle connections in the pool.
+# TYPE jdbc_connections_min gauge
+jdbc_connections_min{name="dataSource",variant="after"} 10.0
+# HELP jvm_info JVM version info
+# TYPE jvm_info gauge
+jvm_info{runtime="OpenJDK Runtime Environment",variant="after",vendor="Debian",version="21.0.13.1+2-1-deb13u1-Debian"} 1
+# HELP jvm_buffer_count_buffers An estimate of the number of buffers in the pool
+# TYPE jvm_buffer_count_buffers gauge
+jvm_buffer_count_buffers{id="direct",variant="after"} 31.0
+jvm_buffer_count_buffers{id="mapped",variant="after"} 0.0
+jvm_buffer_count_buffers{id="mapped - 'non-volatile memory'",variant="after"} 0.0
+# HELP jvm_buffer_memory_used_bytes An estimate of the memory that the Java virtual machine is using for this buffer pool
+# TYPE jvm_buffer_memory_used_bytes gauge
+jvm_buffer_memory_used_bytes{id="direct",variant="after"} 1157128.0
+jvm_buffer_memory_used_bytes{id="mapped",variant="after"} 0.0
+jvm_buffer_memory_used_bytes{id="mapped - 'non-volatile memory'",variant="after"} 0.0
+# HELP jvm_buffer_total_capacity_bytes An estimate of the total capacity of the buffers in this pool
+# TYPE jvm_buffer_total_capacity_bytes gauge
+jvm_buffer_total_capacity_bytes{id="direct",variant="after"} 1157127.0
+jvm_buffer_total_capacity_bytes{id="mapped",variant="after"} 0.0
+jvm_buffer_total_capacity_bytes{id="mapped - 'non-volatile memory'",variant="after"} 0.0
+# HELP jvm_classes_loaded_classes The number of classes that are currently loaded in the Java virtual machine
+# TYPE jvm_classes_loaded_classes gauge
+jvm_classes_loaded_classes{variant="after"} 21741.0
+# HELP jvm_classes_loaded_count_classes_total The number of classes loaded in the Java virtual machine
+# TYPE jvm_classes_loaded_count_classes_total counter
+jvm_classes_loaded_count_classes_total{variant="after"} 21741.0
+# HELP jvm_classes_unloaded_classes_total The number of classes unloaded in the Java virtual machine
+# TYPE jvm_classes_unloaded_classes_total counter
+jvm_classes_unloaded_classes_total{variant="after"} 0.0
+# HELP jvm_compilation_time_ms_total The approximate accumulated elapsed time spent in compilation
+# TYPE jvm_compilation_time_ms_total counter
+jvm_compilation_time_ms_total{compiler="HotSpot 64-Bit Tiered Compilers",variant="after"} 16166.0
+# HELP jvm_gc_concurrent_phase_time_seconds Time spent in concurrent phase
+# TYPE jvm_gc_concurrent_phase_time_seconds summary
+jvm_gc_concurrent_phase_time_seconds_count{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC",variant="after"} 2
+jvm_gc_concurrent_phase_time_seconds_sum{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC",variant="after"} 0.008
+# HELP jvm_gc_concurrent_phase_time_seconds_max Time spent in concurrent phase
+# TYPE jvm_gc_concurrent_phase_time_seconds_max gauge
+jvm_gc_concurrent_phase_time_seconds_max{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC",variant="after"} 0.008
+# HELP jvm_gc_live_data_size_bytes Size of long-lived heap memory pool after reclamation
+# TYPE jvm_gc_live_data_size_bytes gauge
+jvm_gc_live_data_size_bytes{variant="after"} 0.0
+# HELP jvm_gc_max_data_size_bytes Max size of long-lived heap memory pool
+# TYPE jvm_gc_max_data_size_bytes gauge
+jvm_gc_max_data_size_bytes{variant="after"} 4.02653184E8
+# HELP jvm_gc_memory_allocated_bytes_total Incremented for an increase in the size of the (young) heap memory pool after one GC to before the next
+# TYPE jvm_gc_memory_allocated_bytes_total counter
+jvm_gc_memory_allocated_bytes_total{variant="after"} 5.74619648E8
+# HELP jvm_gc_memory_promoted_bytes_total Count of positive increases in the size of the old generation memory pool before GC to after GC
+# TYPE jvm_gc_memory_promoted_bytes_total counter
+jvm_gc_memory_promoted_bytes_total{variant="after"} 1.7247992E7
+# HELP jvm_gc_overhead An approximation of the percent of CPU time used by GC activities over the last lookback period or since monitoring began, whichever is shorter, in the range [0..1]
+# TYPE jvm_gc_overhead gauge
+jvm_gc_overhead{variant="after"} 0.020278591761559207
+# HELP jvm_gc_pause_seconds Time spent in GC pause
+# TYPE jvm_gc_pause_seconds summary
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation",variant="after"} 3
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation",variant="after"} 0.09
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="Metadata GC Threshold",gc="G1 Young Generation",variant="after"} 1
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="Metadata GC Threshold",gc="G1 Young Generation",variant="after"} 0.032
+# HELP jvm_gc_pause_seconds_max Time spent in GC pause
+# TYPE jvm_gc_pause_seconds_max gauge
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation",variant="after"} 0.062
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="Metadata GC Threshold",gc="G1 Young Generation",variant="after"} 0.032
+# HELP jvm_memory_committed_bytes The amount of memory in bytes that is committed for the Java virtual machine to use
+# TYPE jvm_memory_committed_bytes gauge
+jvm_memory_committed_bytes{area="heap",id="G1 Eden Space",variant="after"} 1.59383552E8
+jvm_memory_committed_bytes{area="heap",id="G1 Old Gen",variant="after"} 9.961472E7
+jvm_memory_committed_bytes{area="heap",id="G1 Survivor Space",variant="after"} 9437184.0
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'non-nmethods'",variant="after"} 2555904.0
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'",variant="after"} 8323072.0
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'",variant="after"} 2.2544384E7
+jvm_memory_committed_bytes{area="nonheap",id="Compressed Class Space",variant="after"} 1.605632E7
+jvm_memory_committed_bytes{area="nonheap",id="Metaspace",variant="after"} 1.1403264E8
+# HELP jvm_memory_max_bytes The maximum amount of memory in bytes that can be used for memory management
+# TYPE jvm_memory_max_bytes gauge
+jvm_memory_max_bytes{area="heap",id="G1 Eden Space",variant="after"} -1.0
+jvm_memory_max_bytes{area="heap",id="G1 Old Gen",variant="after"} 4.02653184E8
+jvm_memory_max_bytes{area="heap",id="G1 Survivor Space",variant="after"} -1.0
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'non-nmethods'",variant="after"} 5836800.0
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'",variant="after"} 1.22912768E8
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'",variant="after"} 1.22908672E8
+jvm_memory_max_bytes{area="nonheap",id="Compressed Class Space",variant="after"} 1.073741824E9
+jvm_memory_max_bytes{area="nonheap",id="Metaspace",variant="after"} -1.0
+# HELP jvm_memory_usage_after_gc The percentage of long-lived heap pool used after the last GC event, in the range [0..1]
+# TYPE jvm_memory_usage_after_gc gauge
+jvm_memory_usage_after_gc{area="heap",pool="long-lived",variant="after"} 0.09776852528254192
+# HELP jvm_memory_used_bytes The amount of used memory
+# TYPE jvm_memory_used_bytes gauge
+jvm_memory_used_bytes{area="heap",id="G1 Eden Space",variant="after"} 5.8720256E7
+jvm_memory_used_bytes{area="heap",id="G1 Old Gen",variant="after"} 3.9366808E7
+jvm_memory_used_bytes{area="heap",id="G1 Survivor Space",variant="after"} 8912896.0
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'non-nmethods'",variant="after"} 2145408.0
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'",variant="after"} 8291328.0
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'",variant="after"} 2.2543616E7
+jvm_memory_used_bytes{area="nonheap",id="Compressed Class Space",variant="after"} 1.5552808E7
+jvm_memory_used_bytes{area="nonheap",id="Metaspace",variant="after"} 1.12929312E8
+# HELP jvm_threads_daemon_threads The current number of live daemon threads
+# TYPE jvm_threads_daemon_threads gauge
+jvm_threads_daemon_threads{variant="after"} 45.0
+# HELP jvm_threads_live_threads The current number of live threads including both daemon and non-daemon threads
+# TYPE jvm_threads_live_threads gauge
+jvm_threads_live_threads{variant="after"} 53.0
+# HELP jvm_threads_peak_threads The peak live thread count since the Java virtual machine started or peak was reset
+# TYPE jvm_threads_peak_threads gauge
+jvm_threads_peak_threads{variant="after"} 55.0
+# HELP jvm_threads_started_threads_total The total number of application threads started in the JVM
+# TYPE jvm_threads_started_threads_total counter
+jvm_threads_started_threads_total{variant="after"} 63.0
+# HELP jvm_threads_states_threads The current number of threads
+# TYPE jvm_threads_states_threads gauge
+jvm_threads_states_threads{state="blocked",variant="after"} 0.0
+jvm_threads_states_threads{state="new",variant="after"} 0.0
+jvm_threads_states_threads{state="runnable",variant="after"} 16.0
+jvm_threads_states_threads{state="terminated",variant="after"} 0.0
+jvm_threads_states_threads{state="timed-waiting",variant="after"} 11.0
+jvm_threads_states_threads{state="waiting",variant="after"} 26.0
+# HELP logback_events_total Number of log events that were enabled by the effective log level
+# TYPE logback_events_total counter
+logback_events_total{level="debug",variant="after"} 0.0
+logback_events_total{level="error",variant="after"} 0.0
+logback_events_total{level="info",variant="after"} 334.0
+logback_events_total{level="trace",variant="after"} 0.0
+logback_events_total{level="warn",variant="after"} 1.0
+# HELP parser_duration_seconds
+# TYPE parser_duration_seconds histogram
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.001"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.001048576"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.001398101"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.001747626"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.002097151"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.002446676"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.002796201"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.003145726"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.003495251"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.003844776"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.004194304"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.005592405"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.006990506"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.008388607"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.009786708"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.011184809"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.01258291"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.013981011"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.015379112"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.016777216"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.022369621"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.027962026"} 0
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.033554431"} 1
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.039146836"} 2
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.044739241"} 3
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.050331646"} 6
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.055924051"} 9
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.061516456"} 14
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.067108864"} 17
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.089478485"} 24
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.111848106"} 24
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.134217727"} 25
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.156587348"} 28
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.178956969"} 28
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.20132659"} 28
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.223696211"} 28
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.246065832"} 29
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.268435456"} 29
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.357913941"} 29
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.447392426"} 29
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.536870911"} 30
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.626349396"} 30
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.715827881"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.805306366"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.894784851"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="0.984263336"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="1.073741824"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="1.431655765"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="1.789569706"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="2.147483647"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="2.505397588"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="2.863311529"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="3.22122547"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="3.579139411"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="3.937053352"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="4.294967296"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="5.726623061"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="7.158278826"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="8.589934591"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="10.021590356"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="11.453246121"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="12.884901886"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="14.316557651"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="15.748213416"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="17.179869184"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="22.906492245"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="28.633115306"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="30.0"} 32
+parser_duration_seconds_bucket{outcome="COMPLETED",variant="after",le="+Inf"} 32
+parser_duration_seconds_count{outcome="COMPLETED",variant="after"} 32
+parser_duration_seconds_sum{outcome="COMPLETED",variant="after"} 4.073754176
+# HELP parser_duration_seconds_max
+# TYPE parser_duration_seconds_max gauge
+parser_duration_seconds_max{outcome="COMPLETED",variant="after"} 0.705091497
+# HELP parser_jobs_total
+# TYPE parser_jobs_total counter
+parser_jobs_total{outcome="COMPLETED",variant="after"} 32.0
+# HELP parser_reviews_inserted_total
+# TYPE parser_reviews_inserted_total counter
+parser_reviews_inserted_total{variant="after"} 400.0
+# HELP parser_sql_prepared
+# TYPE parser_sql_prepared gauge
+parser_sql_prepared{variant="after"} 3966.0
+# HELP process_cpu_time_ns_total The "cpu time" used by the Java Virtual Machine process
+# TYPE process_cpu_time_ns_total counter
+process_cpu_time_ns_total{variant="after"} 2.743E10
+# HELP process_cpu_usage The "recent cpu usage" for the Java Virtual Machine process
+# TYPE process_cpu_usage gauge
+process_cpu_usage{variant="after"} 0.39999999999999997
+# HELP process_files_max_files The maximum file descriptor count
+# TYPE process_files_max_files gauge
+process_files_max_files{variant="after"} 16384.0
+# HELP process_files_open_files The open file descriptor count
+# TYPE process_files_open_files gauge
+process_files_open_files{variant="after"} 39.0
+# HELP process_start_time_seconds Start time of the process since unix epoch.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds{variant="after"} 1.797426016959E9
+# HELP process_uptime_seconds The uptime of the Java virtual machine
+# TYPE process_uptime_seconds gauge
+process_uptime_seconds{variant="after"} 12.236
+# HELP spring_data_repository_invocations_seconds Duration of repository invocations
+# TYPE spring_data_repository_invocations_seconds summary
+spring_data_repository_invocations_seconds_count{exception="None",method="existsById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 33
+spring_data_repository_invocations_seconds_sum{exception="None",method="existsById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.112535416
+spring_data_repository_invocations_seconds_count{exception="None",method="findById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 143
+spring_data_repository_invocations_seconds_sum{exception="None",method="findById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.105164796
+spring_data_repository_invocations_seconds_count{exception="None",method="findByParseJobId",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 33
+spring_data_repository_invocations_seconds_sum{exception="None",method="findByParseJobId",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 0.524973105
+spring_data_repository_invocations_seconds_count{exception="None",method="findBySourceAndProductIdAndExternalIdIn",repository="ReviewRepository",state="SUCCESS",variant="after"} 32
+spring_data_repository_invocations_seconds_sum{exception="None",method="findBySourceAndProductIdAndExternalIdIn",repository="ReviewRepository",state="SUCCESS",variant="after"} 0.297333524
+spring_data_repository_invocations_seconds_count{exception="None",method="findByStatus",repository="ParseJobRepository",state="SUCCESS",variant="after"} 1
+spring_data_repository_invocations_seconds_sum{exception="None",method="findByStatus",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.124312949
+spring_data_repository_invocations_seconds_count{exception="None",method="getReferenceById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 32
+spring_data_repository_invocations_seconds_sum{exception="None",method="getReferenceById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.011805772
+spring_data_repository_invocations_seconds_count{exception="None",method="linked",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 28
+spring_data_repository_invocations_seconds_sum{exception="None",method="linked",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 0.170028428
+spring_data_repository_invocations_seconds_count{exception="None",method="save",repository="ParseJobRepository",state="SUCCESS",variant="after"} 96
+spring_data_repository_invocations_seconds_sum{exception="None",method="save",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.102423004
+spring_data_repository_invocations_seconds_count{exception="None",method="save",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 3200
+spring_data_repository_invocations_seconds_sum{exception="None",method="save",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 1.14256031
+spring_data_repository_invocations_seconds_count{exception="None",method="save",repository="ReviewRepository",state="SUCCESS",variant="after"} 400
+spring_data_repository_invocations_seconds_sum{exception="None",method="save",repository="ReviewRepository",state="SUCCESS",variant="after"} 0.274693687
+# HELP spring_data_repository_invocations_seconds_max Duration of repository invocations
+# TYPE spring_data_repository_invocations_seconds_max gauge
+spring_data_repository_invocations_seconds_max{exception="None",method="existsById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.021083166
+spring_data_repository_invocations_seconds_max{exception="None",method="findById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.009406451
+spring_data_repository_invocations_seconds_max{exception="None",method="findByParseJobId",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 0.066089017
+spring_data_repository_invocations_seconds_max{exception="None",method="findBySourceAndProductIdAndExternalIdIn",repository="ReviewRepository",state="SUCCESS",variant="after"} 0.01946484
+spring_data_repository_invocations_seconds_max{exception="None",method="findByStatus",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.124312949
+spring_data_repository_invocations_seconds_max{exception="None",method="getReferenceById",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.003975544
+spring_data_repository_invocations_seconds_max{exception="None",method="linked",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 0.067085269
+spring_data_repository_invocations_seconds_max{exception="None",method="save",repository="ParseJobRepository",state="SUCCESS",variant="after"} 0.042103887
+spring_data_repository_invocations_seconds_max{exception="None",method="save",repository="ReviewParseJobRepository",state="SUCCESS",variant="after"} 0.064292897
+spring_data_repository_invocations_seconds_max{exception="None",method="save",repository="ReviewRepository",state="SUCCESS",variant="after"} 0.009433597
+# HELP system_cpu_count The number of processors available to the Java virtual machine
+# TYPE system_cpu_count gauge
+system_cpu_count{variant="after"} 4.0
+# HELP system_cpu_usage The "recent cpu usage" of the system the application is running in
+# TYPE system_cpu_usage gauge
+system_cpu_usage{variant="after"} 0.26666666666666666
+# HELP system_load_average_1m The sum of the number of runnable entities queued to available processors and the number of runnable entities running on the available processors averaged over a period of time
+# TYPE system_load_average_1m gauge
+system_load_average_1m{variant="after"} 2.81787109375
+# HELP tasks_scheduled_execution_active_seconds
+# TYPE tasks_scheduled_execution_active_seconds summary
+tasks_scheduled_execution_active_seconds_count{code_function="schedulePendingJobs",code_namespace="com.example.parser.concurrency.ParseJobScheduler",exception="none",outcome="UNKNOWN",variant="after"} 0
+tasks_scheduled_execution_active_seconds_sum{code_function="schedulePendingJobs",code_namespace="com.example.parser.concurrency.ParseJobScheduler",exception="none",outcome="UNKNOWN",variant="after"} 0.0
+# HELP tasks_scheduled_execution_active_seconds_max
+# TYPE tasks_scheduled_execution_active_seconds_max gauge
+tasks_scheduled_execution_active_seconds_max{code_function="schedulePendingJobs",code_namespace="com.example.parser.concurrency.ParseJobScheduler",exception="none",outcome="UNKNOWN",variant="after"} 0.0
+# HELP tasks_scheduled_execution_seconds
+# TYPE tasks_scheduled_execution_seconds summary
+tasks_scheduled_execution_seconds_count{code_function="schedulePendingJobs",code_namespace="com.example.parser.concurrency.ParseJobScheduler",error="none",exception="none",outcome="SUCCESS",variant="after"} 1
+tasks_scheduled_execution_seconds_sum{code_function="schedulePendingJobs",code_namespace="com.example.parser.concurrency.ParseJobScheduler",error="none",exception="none",outcome="SUCCESS",variant="after"} 0.13446153
+# HELP tasks_scheduled_execution_seconds_max
+# TYPE tasks_scheduled_execution_seconds_max gauge
+tasks_scheduled_execution_seconds_max{code_function="schedulePendingJobs",code_namespace="com.example.parser.concurrency.ParseJobScheduler",error="none",exception="none",outcome="SUCCESS",variant="after"} 0.13446153
+# HELP tomcat_sessions_active_current_sessions
+# TYPE tomcat_sessions_active_current_sessions gauge
+tomcat_sessions_active_current_sessions{variant="after"} 0.0
+# HELP tomcat_sessions_active_max_sessions
+# TYPE tomcat_sessions_active_max_sessions gauge
+tomcat_sessions_active_max_sessions{variant="after"} 0.0
+# HELP tomcat_sessions_alive_max_seconds
+# TYPE tomcat_sessions_alive_max_seconds gauge
+tomcat_sessions_alive_max_seconds{variant="after"} 0.0
+# HELP tomcat_sessions_created_sessions_total
+# TYPE tomcat_sessions_created_sessions_total counter
+tomcat_sessions_created_sessions_total{variant="after"} 0.0
+# HELP tomcat_sessions_expired_sessions_total
+# TYPE tomcat_sessions_expired_sessions_total counter
+tomcat_sessions_expired_sessions_total{variant="after"} 0.0
+# HELP tomcat_sessions_rejected_sessions_total
+# TYPE tomcat_sessions_rejected_sessions_total counter
+tomcat_sessions_rejected_sessions_total{variant="after"} 0.0

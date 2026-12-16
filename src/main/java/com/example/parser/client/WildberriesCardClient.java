@@ -33,9 +33,13 @@ public class WildberriesCardClient {
         return extractNmId(productUrl);
     }
 
+    @org.springframework.beans.factory.annotation.Value("${parser.fixture:}")
+    private String fixture = "";
+
     public String getImtId(String productUrl) {
 
         String nmId = extractNmId(productUrl);
+        if (!fixture.isEmpty()) return nmId;
 
         long productId = Long.parseLong(nmId);
 

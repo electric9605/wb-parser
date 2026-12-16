@@ -1,0 +1,34 @@
+before seconds 7.739 jobs/s 41.349011500193825 mean ms 40.541048775
+parser_reviews_inserted_total 0.0
+parser_sql_prepared 162959.0
+jvm_gc_memory_allocated_bytes_total 4902092800.0
+process_cpu_time_ns_total 27620000000.0
+jvm_gc_pause_seconds_count 33.0
+jvm_gc_pause_seconds_sum 0.2
+fetch 320 5.718168890625 11.612022
+map 320 0.3375277125 0.610202
+persist 320 33.05259890625 76.43209
+job 320 40.5517839 87.646618
+pauses, ms, Hz 35 218.801 4.522548132833699
+Counter({'WAITING': 24, 'RUNNABLE': 20, 'TIMED_WAITING': 12})
+review-parser-68 RUNNABLE <init>
+review-parser-69 RUNNABLE cloneLobs
+review-parser-80 RUNNABLE getReader
+review-parser-81 RUNNABLE identityHashCode
+after seconds 6.763 jobs/s 47.31627975750406 mean ms 17.908652699999998
+parser_reviews_inserted_total 0.0
+parser_sql_prepared 35523.0
+jvm_gc_memory_allocated_bytes_total 2661285880.0
+process_cpu_time_ns_total 19330000000.0
+jvm_gc_pause_seconds_count 18.0
+jvm_gc_pause_seconds_sum 0.138
+fetch 320 4.644915775 9.593354
+map 320 0.26384691875 0.48085
+persist 320 10.839061996875 28.239124
+job 320 17.92067818125 40.151564
+pauses, ms, Hz 20 156.29 2.957267484844004
+Counter({'WAITING': 26, 'RUNNABLE': 16, 'TIMED_WAITING': 11})
+review-parser-68 WAITING park
+review-parser-69 WAITING park
+review-parser-80 WAITING park
+review-parser-81 WAITING park

@@ -17,3 +17,9 @@ target/
 
 # Environment
 .env
+
+!perf/results/**/*.log
+!perf/results/*.log
+*.hprof
+*.jfr
+perf/runs/

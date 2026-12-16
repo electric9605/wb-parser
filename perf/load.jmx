@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3"><hashTree>
+<TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="WB local only"><elementProp name="TestPlan.user_defined_variables" elementType="Arguments"><collectionProp name="Arguments.arguments"/></elementProp></TestPlan><hashTree>
+<ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Buyers">
+<stringProp name="ThreadGroup.on_sample_error">stopthread</stringProp>
+<elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop">
+<boolProp name="LoopController.continue_forever">false</boolProp>
+<stringProp name="LoopController.loops">${__P(loops,30)}</stringProp></elementProp>
+<stringProp name="ThreadGroup.num_threads">${__P(users,4)}</stringProp>
+<stringProp name="ThreadGroup.ramp_time">1</stringProp></ThreadGroup><hashTree>
+<HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="JSON"><collectionProp name="HeaderManager.headers"><elementProp name="Content-Type" elementType="Header"><stringProp name="Header.name">Content-Type</stringProp><stringProp name="Header.value">application/json</stringProp></elementProp></collectionProp></HeaderManager><hashTree/>
+<HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST job">
+<stringProp name="HTTPSampler.domain">127.0.0.1</stringProp><stringProp name="HTTPSampler.port">8080</stringProp>
+<stringProp name="HTTPSampler.protocol">http</stringProp><stringProp name="HTTPSampler.path">/api/parsing/wildberries</stringProp>
+<stringProp name="HTTPSampler.method">POST</stringProp>
+<stringProp name="HTTPSampler.connect_timeout">3000</stringProp><stringProp name="HTTPSampler.response_timeout">15000</stringProp>
+<boolProp name="HTTPSampler.use_keepalive">true</boolProp><boolProp name="HTTPSampler.postBodyRaw">true</boolProp><elementProp name="HTTPsampler.Arguments" elementType="Arguments"><collectionProp name="Arguments.arguments"><elementProp name="" elementType="HTTPArgument"><boolProp name="HTTPArgument.always_encode">false</boolProp><stringProp name="Argument.value">{"productUrl":"https://www.wildberries.ru/catalog/20723586${__threadNum}/detail.aspx"}</stringProp><stringProp name="Argument.metadata">=</stringProp></elementProp></collectionProp></elementProp></HTTPSamplerProxy><hashTree><JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="Validate">
+<stringProp name="scriptLanguage">groovy</stringProp><stringProp name="cacheKey">true</stringProp><stringProp name="script">def data = new groovy.json.JsonSlurper().parseText(prev.responseDataAsString)
+assert prev.responseCode == '202' &amp;&amp; data.id
+vars.put('id',data.id.toString())
+vars.put('pending','true')
+vars.put('start',System.currentTimeMillis().toString())</stringProp></JSR223Assertion><hashTree/></hashTree>
+<WhileController guiclass="WhileControllerGui" testclass="WhileController" testname="Wait"><stringProp name="WhileController.condition">${pending}</stringProp></WhileController><hashTree>
+<ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="Poll interval"><stringProp name="ConstantTimer.delay">50</stringProp></ConstantTimer><hashTree/>
+<HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET status">
+<stringProp name="HTTPSampler.domain">127.0.0.1</stringProp><stringProp name="HTTPSampler.port">8080</stringProp>
+<stringProp name="HTTPSampler.protocol">http</stringProp><stringProp name="HTTPSampler.path">/api/parsing/${id}</stringProp>
+<stringProp name="HTTPSampler.method">GET</stringProp>
+<stringProp name="HTTPSampler.connect_timeout">3000</stringProp><stringProp name="HTTPSampler.response_timeout">15000</stringProp>
+<boolProp name="HTTPSampler.use_keepalive">true</boolProp></HTTPSamplerProxy><hashTree><JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="Validate">
+<stringProp name="scriptLanguage">groovy</stringProp><stringProp name="cacheKey">true</stringProp><stringProp name="script">def data = new groovy.json.JsonSlurper().parseText(prev.responseDataAsString)
+assert System.currentTimeMillis()-vars.get('start').toLong() &lt; 30000
+assert data.status in ['PENDING','RUNNING','COMPLETED']
+if (data.status == 'COMPLETED') {
+ assert data.reviewsCount == 100
+ vars.put('pending','false')
+}</stringProp></JSR223Assertion><hashTree/></hashTree>
+</hashTree><HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET reviews">
+<stringProp name="HTTPSampler.domain">127.0.0.1</stringProp><stringProp name="HTTPSampler.port">8080</stringProp>
+<stringProp name="HTTPSampler.protocol">http</stringProp><stringProp name="HTTPSampler.path">/api/parsing/${id}/reviews</stringProp>
+<stringProp name="HTTPSampler.method">GET</stringProp>
+<stringProp name="HTTPSampler.connect_timeout">3000</stringProp><stringProp name="HTTPSampler.response_timeout">15000</stringProp>
+<boolProp name="HTTPSampler.use_keepalive">true</boolProp></HTTPSamplerProxy><hashTree><JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="Validate">
+<stringProp name="scriptLanguage">groovy</stringProp><stringProp name="cacheKey">true</stringProp><stringProp name="script">def data = new groovy.json.JsonSlurper().parseText(prev.responseDataAsString)
+assert data.size() == 100
+assert data*.externalId.toSet().size() == 100
+assert data.every { it.productId == '20723586'+(ctx.threadNum+1) }</stringProp></JSR223Assertion><hashTree/></hashTree>
+</hashTree></hashTree></hashTree></jmeterTestPlan>

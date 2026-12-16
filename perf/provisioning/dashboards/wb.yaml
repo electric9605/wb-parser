@@ -1,0 +1,6 @@
+apiVersion: 1
+providers:
+  - name: WB
+    type: file
+    options:
+      path: ${WB_DASHBOARDS}

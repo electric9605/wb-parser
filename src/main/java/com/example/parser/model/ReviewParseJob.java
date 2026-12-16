@@ -7,6 +7,7 @@ import java.time.LocalDateTime;
 @Entity
 @Table(
     name = "review_parse_jobs",
+    indexes = @Index(name = "idx_job_review", columnList = "parse_job_id, review_id"),
     uniqueConstraints = {
         @UniqueConstraint(
             name = "uk_review_parse_job",

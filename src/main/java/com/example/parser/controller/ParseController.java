@@ -47,7 +47,7 @@ public class ParseController {
         String productId = cardClient.getNmId(productUrl);
 
         // Идентификатор группы товаров (imtId).
-        String imtId = cardClient.getImtId(productUrl);
+        String imtId = com.example.parser.monitoring.Stages.time("card", () -> cardClient.getImtId(productUrl));
 
         // Сохраняем оба идентификатора в задаче.
         ParseJob job = parseJobService.createWildberriesJob(

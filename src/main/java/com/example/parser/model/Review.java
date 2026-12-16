@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
 @Entity
+@EntityListeners(com.example.parser.monitoring.ReviewInsertListener.class)
 @Table(
     name = "reviews",
     uniqueConstraints = {
@@ -58,6 +59,21 @@ public class Review {
         if (collectedAt == null) {
             collectedAt = LocalDateTime.now();
         }
+    }
+
+    public Review retryCopy() {
+        Review copy = new Review();
+        copy.externalId = externalId;
+        copy.source = source;
+        copy.productId = productId;
+        copy.author = author;
+        copy.rating = rating;
+        copy.text = text;
+        copy.pros = pros;
+        copy.cons = cons;
+        copy.reviewDate = reviewDate;
+        copy.productUrl = productUrl;
+        return copy;
     }
 
     public Long getId() {

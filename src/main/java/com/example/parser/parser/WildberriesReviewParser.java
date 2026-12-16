@@ -11,6 +11,11 @@ import com.example.parser.service.ReviewParseJobService;
 import com.example.parser.service.ReviewService;
 import org.springframework.stereotype.Service;
 
+import com.example.parser.service.BatchWriter;
+import io.micrometer.core.instrument.MeterRegistry;
+import io.micrometer.core.instrument.simple.SimpleMeterRegistry;
+import io.opentelemetry.api.trace.*;
+import static com.example.parser.monitoring.Stages.time;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -40,9 +45,37 @@ public class WildberriesReviewParser {
         this.parseJobRepository = parseJobRepository;
     }
 
-    // Выполняет парсинг отзывов для одной задачи.
-    public ParseJob parse(Long jobId) {
+    private MeterRegistry meters = new SimpleMeterRegistry();
+    private BatchWriter writer;
+    private boolean baseline = true;
 
+    @org.springframework.beans.factory.annotation.Autowired
+    void configure(MeterRegistry meters, BatchWriter writer,
+                   @org.springframework.beans.factory.annotation.Value("${parser.baseline:false}") boolean baseline) {
+        this.meters = meters;
+        this.writer = writer;
+        this.baseline = baseline;
+    }
+
+    public ParseJob parse(Long jobId) {
+        return time("job", () -> {
+            long start = System.nanoTime();
+            String outcome = "FAILED";
+            try {
+                ParseJob result = execute(jobId);
+                outcome = result.getStatus().name();
+                return result;
+            } finally {
+                Span.current().setAttribute("parser.outcome", outcome);
+                if (outcome.equals("FAILED")) Span.current().setStatus(StatusCode.ERROR);
+                meters.counter("parser.jobs", "outcome", outcome).increment();
+                meters.timer("parser.duration", "outcome", outcome)
+                        .record(System.nanoTime() - start, java.util.concurrent.TimeUnit.NANOSECONDS);
+            }
+        });
+    }
+
+    private ParseJob execute(Long jobId) {
         if (jobId == null) {
             throw new IllegalArgumentException(
                     "ID задачи не может быть null"
@@ -69,14 +102,14 @@ public class WildberriesReviewParser {
             );
         }
 
-        parseJobService.startJob(jobId);
+        time("start", () -> parseJobService.startJob(jobId));
 
-        int processedCount = 0;
+
         List<String> errors = new ArrayList<>();
 
         try {
             WildberriesResponse response =
-                    wildberriesClient.getFeedbacks(imtId);
+                    time("fetch", () -> wildberriesClient.getFeedbacks(imtId));
 
             if (response == null || response.getFeedbacks() == null) {
                 throw new IllegalStateException(
@@ -84,66 +117,27 @@ public class WildberriesReviewParser {
                 );
             }
 
-            for (var feedback : response.getFeedbacks()) {
-
-                try {
-                    // Пропускаем некорректные отзывы.
-                    if (feedback == null || feedback.getNmId() == null) {
-                        continue;
+            var rows = time("map", () -> {
+                List<Review> mapped = new ArrayList<>();
+                long target = Long.parseLong(productId);
+                for (var feedback : response.getFeedbacks()) {
+                    if (feedback == null || feedback.getNmId() == null) continue;
+                    if (baseline ? !productId.equals(String.valueOf(feedback.getNmId()))
+                            : target != feedback.getNmId()) continue;
+                    try {
+                        Review row = reviewMapper.toReview(feedback);
+                        if (row == null) throw new IllegalStateException("Не удалось преобразовать отзыв");
+                        mapped.add(row);
+                    } catch (Exception ex) {
+                        errors.add("Отзыв " + feedback.getId() + ": " + getErrorMessage(ex));
                     }
-
-                    // Сначала проверяем артикул исходного отзыва.
-                    // Чужие отзывы не передаём в mapper.
-                    if (!productId.equals(
-                            String.valueOf(feedback.getNmId()))) {
-                        continue;
-                    }
-
-                    // Преобразуем только отзыв нужного товара.
-                    Review review = reviewMapper.toReview(feedback);
-
-                    if (review == null) {
-                        throw new IllegalStateException(
-                                "Не удалось преобразовать отзыв"
-                        );
-                    }
-
-                    Review savedReview =
-                            reviewService.saveOrUpdate(review);
-
-                    reviewParseJobService.registerDiscovery(
-                            savedReview.getId(),
-                            jobId
-                    );
-
-                    processedCount++;
-
-                } catch (Exception exception) {
-
-                    String feedbackId = feedback == null
-                            ? "неизвестен"
-                            : feedback.getId();
-
-                    errors.add(
-                            "Отзыв " + feedbackId + ": "
-                                    + getErrorMessage(exception)
-                    );
                 }
-            }
-
-            if (errors.isEmpty()) {
-                return parseJobService.completeJob(
-                        jobId,
-                        processedCount
-                );
-            }
-
-            return parseJobService.partiallyCompleteJob(
-                    jobId,
-                    processedCount,
-                    buildErrorMessage(errors)
-            );
-
+                return mapped;
+            });
+            int count = time("persist", () -> persist(rows, jobId, errors));
+            return time("finish", () -> errors.isEmpty()
+                    ? parseJobService.completeJob(jobId, count)
+                    : parseJobService.partiallyCompleteJob(jobId, count, buildErrorMessage(errors)));
         } catch (Exception exception) {
 
             return parseJobService.failJob(
@@ -151,6 +145,34 @@ public class WildberriesReviewParser {
                     getErrorMessage(exception)
             );
         }
+    }
+
+    private int persist(List<Review> rows, Long jobId, List<String> errors) {
+        int count = 0;
+        for (int i = 0; i < rows.size(); i += 128) {
+            var batch = rows.subList(i, Math.min(i + 128, rows.size()));
+            if (!baseline) {
+                try {
+                    writer.write(jobId, batch);
+                    count += batch.size();
+                    continue;
+                } catch (RuntimeException conflict) {
+                    meters.counter("parser.batch.fallback").increment();
+                    org.slf4j.LoggerFactory.getLogger(getClass()).warn("Retry batch job={}", jobId, conflict);
+                }
+            }
+            for (var row : batch) {
+                try {
+                    if (!baseline && row.getId() != null) row = row.retryCopy();
+                    var saved = reviewService.saveOrUpdate(row);
+                    reviewParseJobService.registerDiscovery(saved.getId(), jobId);
+                    count++;
+                } catch (Exception ex) {
+                    errors.add("Отзыв " + row.getExternalId() + ": " + getErrorMessage(ex));
+                }
+            }
+        }
+        return count;
     }
 
     private String getErrorMessage(Exception exception) {

@@ -11,7 +11,7 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
-    show-sql: true
+    show-sql: false
     open-in-view: false
     properties:
       hibernate:
@@ -24,3 +24,16 @@ spring:
 
 server:
   port: 8080
+management:
+  server:
+    address: 127.0.0.1
+    port: 8081
+  endpoints.web.exposure.include: health,info,metrics,prometheus,threaddump
+  info.env.enabled: true
+  metrics.distribution.percentiles-histogram:
+    parser.duration: true
+    http.server.requests: true
+info:
+  app:
+    name: WB Review Parser
+    variant: 5

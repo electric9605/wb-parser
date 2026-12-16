@@ -59,7 +59,7 @@ public class ReviewService {
         return reviewRepository.saveAndFlush(existingReview);
     }
 
-    private void updateReview(Review existing, Review incoming) {
+    static void updateReview(Review existing, Review incoming) {
 
         existing.setAuthor(incoming.getAuthor());
         existing.setRating(incoming.getRating());

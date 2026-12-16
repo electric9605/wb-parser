@@ -1,0 +1,760 @@
+{
+  "data": [
+    {
+      "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+      "spans": [
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "d030c81e175fb0eb",
+          "operationName": "parser.finish",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "ee452b361ebc6e00"
+            }
+          ],
+          "startTime": 1797426172837745,
+          "duration": 3301,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "4352ca215d5f936c",
+          "operationName": "parser.persist",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "ee452b361ebc6e00"
+            }
+          ],
+          "startTime": 1797426172756237,
+          "duration": 81335,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "acd666fb14342bd9",
+          "operationName": "POST /api/parsing/wildberries",
+          "references": [],
+          "startTime": 1797426172729112,
+          "duration": 11384,
+          "tags": [
+            {
+              "key": "client.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "http.request.method",
+              "type": "string",
+              "value": "POST"
+            },
+            {
+              "key": "http.response.status_code",
+              "type": "int64",
+              "value": 202
+            },
+            {
+              "key": "http.route",
+              "type": "string",
+              "value": "/api/parsing/wildberries"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "network.peer.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "network.peer.port",
+              "type": "int64",
+              "value": 42328
+            },
+            {
+              "key": "network.protocol.version",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "io.opentelemetry.tomcat-10.0"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "2.26.0-alpha"
+            },
+            {
+              "key": "server.address",
+              "type": "string",
+              "value": "localhost"
+            },
+            {
+              "key": "server.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 39
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "http-nio-127.0.0.1-8080-exec-3"
+            },
+            {
+              "key": "url.path",
+              "type": "string",
+              "value": "/api/parsing/wildberries"
+            },
+            {
+              "key": "url.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "user_agent.original",
+              "type": "string",
+              "value": "curl/8.14.1"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "c7783f79632b2154",
+          "operationName": "parser.fetch",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "ee452b361ebc6e00"
+            }
+          ],
+          "startTime": 1797426172741865,
+          "duration": 12001,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "bf47b5334c678378",
+          "operationName": "parser.card",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "acd666fb14342bd9"
+            }
+          ],
+          "startTime": 1797426172732489,
+          "duration": 494,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 39
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "http-nio-127.0.0.1-8080-exec-3"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "7a2e1bd2df0fbb1f",
+          "operationName": "GET /",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "14dffc074f9dbb83"
+            }
+          ],
+          "startTime": 1797426172748412,
+          "duration": 1472,
+          "tags": [
+            {
+              "key": "client.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "http.request.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.response.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.route",
+              "type": "string",
+              "value": "/"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "network.peer.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "network.peer.port",
+              "type": "int64",
+              "value": 41424
+            },
+            {
+              "key": "network.protocol.version",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "io.opentelemetry.java-http-server"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "2.26.0-alpha"
+            },
+            {
+              "key": "server.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "server.port",
+              "type": "int64",
+              "value": 8099
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 44
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "url.path",
+              "type": "string",
+              "value": "/207235866"
+            },
+            {
+              "key": "url.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "user_agent.original",
+              "type": "string",
+              "value": "Mozilla/5.0"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "b819ccd948a56bb3",
+          "operationName": "parser.map",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "ee452b361ebc6e00"
+            }
+          ],
+          "startTime": 1797426172753930,
+          "duration": 2139,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "5a8096a21f2c3a53",
+          "operationName": "parser.start",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "ee452b361ebc6e00"
+            }
+          ],
+          "startTime": 1797426172739277,
+          "duration": 2538,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "ee452b361ebc6e00",
+          "operationName": "parser.job",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "acd666fb14342bd9"
+            }
+          ],
+          "startTime": 1797426172737421,
+          "duration": 103836,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "wb-parser"
+            },
+            {
+              "key": "parser.outcome",
+              "type": "string",
+              "value": "COMPLETED"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+          "spanID": "14dffc074f9dbb83",
+          "operationName": "GET",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "70cc3941172ca332a86e87f4ac9f0c86",
+              "spanID": "c7783f79632b2154"
+            }
+          ],
+          "startTime": 1797426172742355,
+          "duration": 8081,
+          "tags": [
+            {
+              "key": "http.request.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.response.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "io.opentelemetry.spring-webflux-5.0"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "2.26.0-alpha"
+            },
+            {
+              "key": "server.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "server.port",
+              "type": "int64",
+              "value": 8099
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "thread.id",
+              "type": "int64",
+              "value": 74
+            },
+            {
+              "key": "thread.name",
+              "type": "string",
+              "value": "review-parser-74"
+            },
+            {
+              "key": "url.full",
+              "type": "string",
+              "value": "http://127.0.0.1:8099/207235866"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "wb-parser",
+          "tags": [
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "amd64"
+            },
+            {
+              "key": "os.description",
+              "type": "string",
+              "value": "Linux 6.18.64"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "6.18.64"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 14
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Debian OpenJDK 64-Bit Server VM 21.0.13.1+2-1-deb13u1-Debian"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "OpenJDK Runtime Environment"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "21.0.13.1+2-1-deb13u1-Debian"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "0.0.1-SNAPSHOT"
+            },
+            {
+              "key": "telemetry.distro.name",
+              "type": "string",
+              "value": "opentelemetry-java-instrumentation"
+            },
+            {
+              "key": "telemetry.distro.version",
+              "type": "string",
+              "value": "2.26.0"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "java"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.60.1"
+            }
+          ]
+        },
+        "p2": {
+          "serviceName": "wb-fixture",
+          "tags": [
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "amd64"
+            },
+            {
+              "key": "os.description",
+              "type": "string",
+              "value": "Linux 6.18.64"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "6.18.64"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 13
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Debian OpenJDK 64-Bit Server VM 21.0.13.1+2-1-deb13u1-Debian"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "OpenJDK Runtime Environment"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "21.0.13.1+2-1-deb13u1-Debian"
+            },
+            {
+              "key": "telemetry.distro.name",
+              "type": "string",
+              "value": "opentelemetry-java-instrumentation"
+            },
+            {
+              "key": "telemetry.distro.version",
+              "type": "string",
+              "value": "2.26.0"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "java"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.60.1"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

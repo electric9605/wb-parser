@@ -1,0 +1,9 @@
+parser:
+  fixture: http://127.0.0.1:8099
+spring:
+  h2.console.enabled: false
+  jpa.properties.hibernate.generate_statistics: true
+logging.level.org.hibernate.stat: WARN
+logging.level.org.hibernate.engine.internal.StatisticalLoggingSessionEventListener: WARN
+logging.level.org.hibernate.session.metrics: WARN
+server.address: 127.0.0.1

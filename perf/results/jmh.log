@@ -1,0 +1,719 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: <workdir>/jdk/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xmx384m -XX:ActiveProcessorCount=4
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.parser.MappingBenchmark.loop
+# Parameters: (size = 100)
+
+# Run progress: 0.00% complete, ETA 00:01:36
+# Fork: 1 of 2
+# Warmup Iteration   1: 84.042 us/op
+# Warmup Iteration   2: 58.008 us/op
+# Warmup Iteration   3: 60.908 us/op
+Iteration   1: 60.402 us/op
+                 gc.alloc.rate:      2121.408 MB/sec
+                 gc.alloc.rate.norm: 134400.419 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            17.000 ms
+
+Iteration   2: 59.734 us/op
+                 gc.alloc.rate:      2145.194 MB/sec
+                 gc.alloc.rate.norm: 134400.415 B/op
+                 gc.count:           20.000 counts
+                 gc.time:            18.000 ms
+
+Iteration   3: 57.824 us/op
+                 gc.alloc.rate:      2216.117 MB/sec
+                 gc.alloc.rate.norm: 134400.401 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            19.000 ms
+
+Iteration   4: 56.935 us/op
+                 gc.alloc.rate:      2249.551 MB/sec
+                 gc.alloc.rate.norm: 134400.401 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            16.000 ms
+
+Iteration   5: 56.154 us/op
+                 gc.alloc.rate:      2281.636 MB/sec
+                 gc.alloc.rate.norm: 134400.388 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            15.000 ms
+
+
+# Run progress: 8.33% complete, ETA 00:01:32
+# Fork: 2 of 2
+# Warmup Iteration   1: 73.852 us/op
+# Warmup Iteration   2: 58.194 us/op
+# Warmup Iteration   3: 61.565 us/op
+Iteration   1: 60.759 us/op
+                 gc.alloc.rate:      2139.042 MB/sec
+                 gc.alloc.rate.norm: 136320.422 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            24.000 ms
+
+Iteration   2: 65.656 us/op
+                 gc.alloc.rate:      1979.603 MB/sec
+                 gc.alloc.rate.norm: 136320.456 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            28.000 ms
+
+Iteration   3: 77.138 us/op
+                 gc.alloc.rate:      1684.835 MB/sec
+                 gc.alloc.rate.norm: 136320.534 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            32.000 ms
+
+Iteration   4: 70.587 us/op
+                 gc.alloc.rate:      1841.243 MB/sec
+                 gc.alloc.rate.norm: 136320.497 B/op
+                 gc.count:           20.000 counts
+                 gc.time:            15.000 ms
+
+Iteration   5: 79.607 us/op
+                 gc.alloc.rate:      1626.043 MB/sec
+                 gc.alloc.rate.norm: 136320.550 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            18.000 ms
+
+
+
+Result "com.example.parser.MappingBenchmark.loop":
+  64.479 ±(99.9%) 12.861 us/op [Average]
+  (min, avg, max) = (56.154, 64.479, 79.607), stdev = 8.507
+  CI (99.9%): [51.619, 77.340] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.alloc.rate":
+  2028.467 ±(99.9%) 356.399 MB/sec [Average]
+  (min, avg, max) = (1626.043, 2028.467, 2281.636), stdev = 235.736
+  CI (99.9%): [1672.068, 2384.867] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.alloc.rate.norm":
+  135360.448 ±(99.9%) 1529.961 B/op [Average]
+  (min, avg, max) = (134400.388, 135360.448, 136320.550), stdev = 1011.975
+  CI (99.9%): [133830.487, 136890.410] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.count":
+  206.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (18.000, 20.600, 23.000), stdev = 1.647
+  CI (99.9%): [206.000, 206.000] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.time":
+  202.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (15.000, 20.200, 32.000), stdev = 5.846
+  CI (99.9%): [202.000, 202.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: <workdir>/jdk/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xmx384m -XX:ActiveProcessorCount=4
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.parser.MappingBenchmark.loop
+# Parameters: (size = 1000)
+
+# Run progress: 16.67% complete, ETA 00:01:23
+# Fork: 1 of 2
+# Warmup Iteration   1: 897.016 us/op
+# Warmup Iteration   2: 616.169 us/op
+# Warmup Iteration   3: 555.509 us/op
+Iteration   1: 610.818 us/op
+                 gc.alloc.rate:      1927.998 MB/sec
+                 gc.alloc.rate.norm: 1235204.229 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            18.000 ms
+
+Iteration   2: 599.728 us/op
+                 gc.alloc.rate:      1962.116 MB/sec
+                 gc.alloc.rate.norm: 1235204.249 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            18.000 ms
+
+Iteration   3: 596.950 us/op
+                 gc.alloc.rate:      1970.421 MB/sec
+                 gc.alloc.rate.norm: 1235204.143 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            16.000 ms
+
+Iteration   4: 589.345 us/op
+                 gc.alloc.rate:      1996.359 MB/sec
+                 gc.alloc.rate.norm: 1235204.090 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            17.000 ms
+
+Iteration   5: 599.907 us/op
+                 gc.alloc.rate:      1961.330 MB/sec
+                 gc.alloc.rate.norm: 1235204.163 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            14.000 ms
+
+
+# Run progress: 25.00% complete, ETA 00:01:15
+# Fork: 2 of 2
+# Warmup Iteration   1: 818.306 us/op
+# Warmup Iteration   2: 683.691 us/op
+# Warmup Iteration   3: 753.726 us/op
+Iteration   1: 687.517 us/op
+                 gc.alloc.rate:      1739.532 MB/sec
+                 gc.alloc.rate.norm: 1254404.773 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            20.000 ms
+
+Iteration   2: 678.211 us/op
+                 gc.alloc.rate:      1763.473 MB/sec
+                 gc.alloc.rate.norm: 1254404.708 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            16.000 ms
+
+Iteration   3: 640.630 us/op
+                 gc.alloc.rate:      1866.770 MB/sec
+                 gc.alloc.rate.norm: 1254404.526 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            17.000 ms
+
+Iteration   4: 603.563 us/op
+                 gc.alloc.rate:      1981.384 MB/sec
+                 gc.alloc.rate.norm: 1254404.188 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   5: 663.587 us/op
+                 gc.alloc.rate:      1802.205 MB/sec
+                 gc.alloc.rate.norm: 1254404.605 B/op
+                 gc.count:           20.000 counts
+                 gc.time:            14.000 ms
+
+
+
+Result "com.example.parser.MappingBenchmark.loop":
+  627.026 ±(99.9%) 56.161 us/op [Average]
+  (min, avg, max) = (589.345, 627.026, 687.517), stdev = 37.147
+  CI (99.9%): [570.864, 683.187] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.alloc.rate":
+  1897.159 ±(99.9%) 146.275 MB/sec [Average]
+  (min, avg, max) = (1739.532, 1897.159, 1996.359), stdev = 96.752
+  CI (99.9%): [1750.884, 2043.434] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.alloc.rate.norm":
+  1244804.367 ±(99.9%) 15299.227 B/op [Average]
+  (min, avg, max) = (1235204.090, 1244804.367, 1254404.773), stdev = 10119.491
+  CI (99.9%): [1229505.140, 1260103.594] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.count":
+  207.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (19.000, 20.700, 22.000), stdev = 1.059
+  CI (99.9%): [207.000, 207.000] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.loop:gc.time":
+  164.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (14.000, 16.400, 20.000), stdev = 2.011
+  CI (99.9%): [164.000, 164.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: <workdir>/jdk/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xmx384m -XX:ActiveProcessorCount=4
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.parser.MappingBenchmark.parallelStream
+# Parameters: (size = 100)
+
+# Run progress: 33.33% complete, ETA 00:01:07
+# Fork: 1 of 2
+# Warmup Iteration   1: 68.808 us/op
+# Warmup Iteration   2: 46.336 us/op
+# Warmup Iteration   3: 42.492 us/op
+Iteration   1: 43.515 us/op
+                 gc.alloc.rate:      3030.033 MB/sec
+                 gc.alloc.rate.norm: 138289.441 B/op
+                 gc.count:           34.000 counts
+                 gc.time:            16.000 ms
+
+Iteration   2: 41.812 us/op
+                 gc.alloc.rate:      3153.512 MB/sec
+                 gc.alloc.rate.norm: 138291.987 B/op
+                 gc.count:           34.000 counts
+                 gc.time:            17.000 ms
+
+Iteration   3: 42.066 us/op
+                 gc.alloc.rate:      3134.482 MB/sec
+                 gc.alloc.rate.norm: 138290.317 B/op
+                 gc.count:           34.000 counts
+                 gc.time:            15.000 ms
+
+Iteration   4: 40.917 us/op
+                 gc.alloc.rate:      3222.423 MB/sec
+                 gc.alloc.rate.norm: 138291.935 B/op
+                 gc.count:           36.000 counts
+                 gc.time:            21.000 ms
+
+Iteration   5: 41.143 us/op
+                 gc.alloc.rate:      3204.571 MB/sec
+                 gc.alloc.rate.norm: 138291.364 B/op
+                 gc.count:           35.000 counts
+                 gc.time:            20.000 ms
+
+
+# Run progress: 41.67% complete, ETA 00:00:58
+# Fork: 2 of 2
+# Warmup Iteration   1: 64.744 us/op
+# Warmup Iteration   2: 64.621 us/op
+# Warmup Iteration   3: 70.228 us/op
+Iteration   1: 57.157 us/op
+                 gc.alloc.rate:      2302.347 MB/sec
+                 gc.alloc.rate.norm: 138272.467 B/op
+                 gc.count:           25.000 counts
+                 gc.time:            20.000 ms
+
+Iteration   2: 47.298 us/op
+                 gc.alloc.rate:      2787.502 MB/sec
+                 gc.alloc.rate.norm: 138290.807 B/op
+                 gc.count:           30.000 counts
+                 gc.time:            19.000 ms
+
+Iteration   3: 41.467 us/op
+                 gc.alloc.rate:      3179.679 MB/sec
+                 gc.alloc.rate.norm: 138290.946 B/op
+                 gc.count:           35.000 counts
+                 gc.time:            20.000 ms
+
+Iteration   4: 45.402 us/op
+                 gc.alloc.rate:      2904.207 MB/sec
+                 gc.alloc.rate.norm: 138291.855 B/op
+                 gc.count:           32.000 counts
+                 gc.time:            18.000 ms
+
+Iteration   5: 41.134 us/op
+                 gc.alloc.rate:      3205.445 MB/sec
+                 gc.alloc.rate.norm: 138292.056 B/op
+                 gc.count:           35.000 counts
+                 gc.time:            20.000 ms
+
+
+
+Result "com.example.parser.MappingBenchmark.parallelStream":
+  44.191 ±(99.9%) 7.587 us/op [Average]
+  (min, avg, max) = (40.917, 44.191, 57.157), stdev = 5.018
+  CI (99.9%): [36.604, 51.778] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.alloc.rate":
+  3012.420 ±(99.9%) 435.817 MB/sec [Average]
+  (min, avg, max) = (2302.347, 3012.420, 3222.423), stdev = 288.266
+  CI (99.9%): [2576.603, 3448.237] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.alloc.rate.norm":
+  138289.317 ±(99.9%) 9.042 B/op [Average]
+  (min, avg, max) = (138272.467, 138289.317, 138292.056), stdev = 5.981
+  CI (99.9%): [138280.275, 138298.360] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.count":
+  330.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (25.000, 33.000, 36.000), stdev = 3.300
+  CI (99.9%): [330.000, 330.000] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.time":
+  186.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (15.000, 18.600, 21.000), stdev = 2.011
+  CI (99.9%): [186.000, 186.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: <workdir>/jdk/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xmx384m -XX:ActiveProcessorCount=4
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.parser.MappingBenchmark.parallelStream
+# Parameters: (size = 1000)
+
+# Run progress: 50.00% complete, ETA 00:00:50
+# Fork: 1 of 2
+# Warmup Iteration   1: 404.451 us/op
+# Warmup Iteration   2: 274.513 us/op
+# Warmup Iteration   3: 260.641 us/op
+Iteration   1: 248.229 us/op
+                 gc.alloc.rate:      5176.745 MB/sec
+                 gc.alloc.rate.norm: 1347894.793 B/op
+                 gc.count:           47.000 counts
+                 gc.time:            38.000 ms
+
+Iteration   2: 249.488 us/op
+                 gc.alloc.rate:      5151.220 MB/sec
+                 gc.alloc.rate.norm: 1347895.763 B/op
+                 gc.count:           45.000 counts
+                 gc.time:            30.000 ms
+
+Iteration   3: 200.743 us/op
+                 gc.alloc.rate:      6401.050 MB/sec
+                 gc.alloc.rate.norm: 1347895.347 B/op
+                 gc.count:           56.000 counts
+                 gc.time:            31.000 ms
+
+Iteration   4: 207.994 us/op
+                 gc.alloc.rate:      6178.822 MB/sec
+                 gc.alloc.rate.norm: 1347895.513 B/op
+                 gc.count:           53.000 counts
+                 gc.time:            32.000 ms
+
+Iteration   5: 346.931 us/op
+                 gc.alloc.rate:      3703.963 MB/sec
+                 gc.alloc.rate.norm: 1347892.191 B/op
+                 gc.count:           32.000 counts
+                 gc.time:            47.000 ms
+
+
+# Run progress: 58.33% complete, ETA 00:00:41
+# Fork: 2 of 2
+# Warmup Iteration   1: 384.395 us/op
+# Warmup Iteration   2: 224.022 us/op
+# Warmup Iteration   3: 220.863 us/op
+Iteration   1: 215.263 us/op
+                 gc.alloc.rate:      5970.229 MB/sec
+                 gc.alloc.rate.norm: 1347895.232 B/op
+                 gc.count:           49.000 counts
+                 gc.time:            27.000 ms
+
+Iteration   2: 217.897 us/op
+                 gc.alloc.rate:      5898.072 MB/sec
+                 gc.alloc.rate.norm: 1347894.445 B/op
+                 gc.count:           50.000 counts
+                 gc.time:            31.000 ms
+
+Iteration   3: 228.412 us/op
+                 gc.alloc.rate:      5626.239 MB/sec
+                 gc.alloc.rate.norm: 1347895.026 B/op
+                 gc.count:           46.000 counts
+                 gc.time:            28.000 ms
+
+Iteration   4: 213.742 us/op
+                 gc.alloc.rate:      6012.660 MB/sec
+                 gc.alloc.rate.norm: 1347894.648 B/op
+                 gc.count:           50.000 counts
+                 gc.time:            26.000 ms
+
+Iteration   5: 212.576 us/op
+                 gc.alloc.rate:      6045.254 MB/sec
+                 gc.alloc.rate.norm: 1347894.985 B/op
+                 gc.count:           51.000 counts
+                 gc.time:            34.000 ms
+
+
+
+Result "com.example.parser.MappingBenchmark.parallelStream":
+  234.128 ±(99.9%) 64.712 us/op [Average]
+  (min, avg, max) = (200.743, 234.128, 346.931), stdev = 42.803
+  CI (99.9%): [169.415, 298.840] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.alloc.rate":
+  5616.425 ±(99.9%) 1186.663 MB/sec [Average]
+  (min, avg, max) = (3703.963, 5616.425, 6401.050), stdev = 784.904
+  CI (99.9%): [4429.763, 6803.088] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.alloc.rate.norm":
+  1347894.794 ±(99.9%) 1.508 B/op [Average]
+  (min, avg, max) = (1347892.191, 1347894.794, 1347895.763), stdev = 0.998
+  CI (99.9%): [1347893.286, 1347896.303] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.count":
+  479.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (32.000, 47.900, 56.000), stdev = 6.471
+  CI (99.9%): [479.000, 479.000] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.parallelStream:gc.time":
+  324.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (26.000, 32.400, 47.000), stdev = 6.204
+  CI (99.9%): [324.000, 324.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: <workdir>/jdk/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xmx384m -XX:ActiveProcessorCount=4
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.parser.MappingBenchmark.stream
+# Parameters: (size = 100)
+
+# Run progress: 66.67% complete, ETA 00:00:33
+# Fork: 1 of 2
+# Warmup Iteration   1: 88.223 us/op
+# Warmup Iteration   2: 58.296 us/op
+# Warmup Iteration   3: 61.133 us/op
+Iteration   1: 77.614 us/op
+                 gc.alloc.rate:      1654.540 MB/sec
+                 gc.alloc.rate.norm: 134688.539 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            25.000 ms
+
+Iteration   2: 68.394 us/op
+                 gc.alloc.rate:      1877.802 MB/sec
+                 gc.alloc.rate.norm: 134718.363 B/op
+                 gc.count:           20.000 counts
+                 gc.time:            18.000 ms
+
+Iteration   3: 73.185 us/op
+                 gc.alloc.rate:      1755.157 MB/sec
+                 gc.alloc.rate.norm: 134728.508 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            15.000 ms
+
+Iteration   4: 67.080 us/op
+                 gc.alloc.rate:      1914.638 MB/sec
+                 gc.alloc.rate.norm: 134728.464 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            20.000 ms
+
+Iteration   5: 65.338 us/op
+                 gc.alloc.rate:      1963.226 MB/sec
+                 gc.alloc.rate.norm: 134725.789 B/op
+                 gc.count:           21.000 counts
+                 gc.time:            24.000 ms
+
+
+# Run progress: 75.00% complete, ETA 00:00:25
+# Fork: 2 of 2
+# Warmup Iteration   1: 98.018 us/op
+# Warmup Iteration   2: 58.533 us/op
+# Warmup Iteration   3: 58.040 us/op
+Iteration   1: 58.511 us/op
+                 gc.alloc.rate:      2225.966 MB/sec
+                 gc.alloc.rate.norm: 136608.975 B/op
+                 gc.count:           24.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   2: 56.981 us/op
+                 gc.alloc.rate:      2286.391 MB/sec
+                 gc.alloc.rate.norm: 136648.396 B/op
+                 gc.count:           25.000 counts
+                 gc.time:            15.000 ms
+
+Iteration   3: 62.607 us/op
+                 gc.alloc.rate:      2080.277 MB/sec
+                 gc.alloc.rate.norm: 136648.435 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            20.000 ms
+
+Iteration   4: 60.925 us/op
+                 gc.alloc.rate:      2138.380 MB/sec
+                 gc.alloc.rate.norm: 136645.937 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   5: 63.056 us/op
+                 gc.alloc.rate:      2065.918 MB/sec
+                 gc.alloc.rate.norm: 136648.438 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+
+
+Result "com.example.parser.MappingBenchmark.stream":
+  65.369 ±(99.9%) 9.736 us/op [Average]
+  (min, avg, max) = (56.981, 65.369, 77.614), stdev = 6.440
+  CI (99.9%): [55.633, 75.105] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.alloc.rate":
+  1996.230 ±(99.9%) 304.772 MB/sec [Average]
+  (min, avg, max) = (1654.540, 1996.230, 2286.391), stdev = 201.588
+  CI (99.9%): [1691.458, 2301.001] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.alloc.rate.norm":
+  135678.984 ±(99.9%) 1531.764 B/op [Average]
+  (min, avg, max) = (134688.539, 135678.984, 136648.438), stdev = 1013.167
+  CI (99.9%): [134147.221, 137210.748] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.count":
+  216.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (18.000, 21.600, 25.000), stdev = 2.221
+  CI (99.9%): [216.000, 216.000] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.time":
+  179.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (14.000, 17.900, 25.000), stdev = 4.202
+  CI (99.9%): [179.000, 179.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: <workdir>/jdk/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xmx384m -XX:ActiveProcessorCount=4
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.parser.MappingBenchmark.stream
+# Parameters: (size = 1000)
+
+# Run progress: 83.33% complete, ETA 00:00:16
+# Fork: 1 of 2
+# Warmup Iteration   1: 839.916 us/op
+# Warmup Iteration   2: 624.050 us/op
+# Warmup Iteration   3: 602.963 us/op
+Iteration   1: 619.875 us/op
+                 gc.alloc.rate:      2067.692 MB/sec
+                 gc.alloc.rate.norm: 1344318.647 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            17.000 ms
+
+Iteration   2: 616.924 us/op
+                 gc.alloc.rate:      2077.487 MB/sec
+                 gc.alloc.rate.norm: 1344292.370 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   3: 597.483 us/op
+                 gc.alloc.rate:      2145.064 MB/sec
+                 gc.alloc.rate.norm: 1344292.146 B/op
+                 gc.count:           24.000 counts
+                 gc.time:            15.000 ms
+
+Iteration   4: 580.054 us/op
+                 gc.alloc.rate:      2209.567 MB/sec
+                 gc.alloc.rate.norm: 1344292.016 B/op
+                 gc.count:           24.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   5: 581.566 us/op
+                 gc.alloc.rate:      2203.558 MB/sec
+                 gc.alloc.rate.norm: 1344292.037 B/op
+                 gc.count:           24.000 counts
+                 gc.time:            15.000 ms
+
+
+# Run progress: 91.67% complete, ETA 00:00:08
+# Fork: 2 of 2
+# Warmup Iteration   1: 811.841 us/op
+# Warmup Iteration   2: 580.255 us/op
+# Warmup Iteration   3: 630.776 us/op
+Iteration   1: 652.477 us/op
+                 gc.alloc.rate:      1964.294 MB/sec
+                 gc.alloc.rate.norm: 1344318.991 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            29.000 ms
+
+Iteration   2: 741.642 us/op
+                 gc.alloc.rate:      1728.099 MB/sec
+                 gc.alloc.rate.norm: 1344293.254 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            54.000 ms
+
+Iteration   3: 741.103 us/op
+                 gc.alloc.rate:      1729.453 MB/sec
+                 gc.alloc.rate.norm: 1344293.136 B/op
+                 gc.count:           17.000 counts
+                 gc.time:            61.000 ms
+
+Iteration   4: 639.169 us/op
+                 gc.alloc.rate:      2005.171 MB/sec
+                 gc.alloc.rate.norm: 1344292.414 B/op
+                 gc.count:           20.000 counts
+                 gc.time:            35.000 ms
+
+Iteration   5: 656.912 us/op
+                 gc.alloc.rate:      1950.746 MB/sec
+                 gc.alloc.rate.norm: 1344292.559 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            32.000 ms
+
+
+
+Result "com.example.parser.MappingBenchmark.stream":
+  642.721 ±(99.9%) 88.263 us/op [Average]
+  (min, avg, max) = (580.054, 642.721, 741.642), stdev = 58.380
+  CI (99.9%): [554.458, 730.983] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.alloc.rate":
+  2008.113 ±(99.9%) 260.490 MB/sec [Average]
+  (min, avg, max) = (1728.099, 2008.113, 2209.567), stdev = 172.298
+  CI (99.9%): [1747.623, 2268.603] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.alloc.rate.norm":
+  1344297.757 ±(99.9%) 16.795 B/op [Average]
+  (min, avg, max) = (1344292.016, 1344297.757, 1344318.991), stdev = 11.109
+  CI (99.9%): [1344280.962, 1344314.552] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.count":
+  213.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (17.000, 21.300, 24.000), stdev = 2.627
+  CI (99.9%): [213.000, 213.000] (assumes normal distribution)
+
+Secondary result "com.example.parser.MappingBenchmark.stream:gc.time":
+  286.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (14.000, 28.600, 61.000), stdev = 17.251
+  CI (99.9%): [286.000, 286.000] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:01:40
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                           (size)  Mode  Cnt        Score       Error   Units
+MappingBenchmark.loop                                  100  avgt   10       64.479 ±    12.861   us/op
+MappingBenchmark.loop:gc.alloc.rate                    100  avgt   10     2028.467 ±   356.399  MB/sec
+MappingBenchmark.loop:gc.alloc.rate.norm               100  avgt   10   135360.448 ±  1529.961    B/op
+MappingBenchmark.loop:gc.count                         100  avgt   10      206.000              counts
+MappingBenchmark.loop:gc.time                          100  avgt   10      202.000                  ms
+MappingBenchmark.loop                                 1000  avgt   10      627.026 ±    56.161   us/op
+MappingBenchmark.loop:gc.alloc.rate                   1000  avgt   10     1897.159 ±   146.275  MB/sec
+MappingBenchmark.loop:gc.alloc.rate.norm              1000  avgt   10  1244804.367 ± 15299.227    B/op
+MappingBenchmark.loop:gc.count                        1000  avgt   10      207.000              counts
+MappingBenchmark.loop:gc.time                         1000  avgt   10      164.000                  ms
+MappingBenchmark.parallelStream                        100  avgt   10       44.191 ±     7.587   us/op
+MappingBenchmark.parallelStream:gc.alloc.rate          100  avgt   10     3012.420 ±   435.817  MB/sec
+MappingBenchmark.parallelStream:gc.alloc.rate.norm     100  avgt   10   138289.317 ±     9.042    B/op
+MappingBenchmark.parallelStream:gc.count               100  avgt   10      330.000              counts
+MappingBenchmark.parallelStream:gc.time                100  avgt   10      186.000                  ms
+MappingBenchmark.parallelStream                       1000  avgt   10      234.128 ±    64.712   us/op
+MappingBenchmark.parallelStream:gc.alloc.rate         1000  avgt   10     5616.425 ±  1186.663  MB/sec
+MappingBenchmark.parallelStream:gc.alloc.rate.norm    1000  avgt   10  1347894.794 ±     1.508    B/op
+MappingBenchmark.parallelStream:gc.count              1000  avgt   10      479.000              counts
+MappingBenchmark.parallelStream:gc.time               1000  avgt   10      324.000                  ms
+MappingBenchmark.stream                                100  avgt   10       65.369 ±     9.736   us/op
+MappingBenchmark.stream:gc.alloc.rate                  100  avgt   10     1996.230 ±   304.772  MB/sec
+MappingBenchmark.stream:gc.alloc.rate.norm             100  avgt   10   135678.984 ±  1531.764    B/op
+MappingBenchmark.stream:gc.count                       100  avgt   10      216.000              counts
+MappingBenchmark.stream:gc.time                        100  avgt   10      179.000                  ms
+MappingBenchmark.stream                               1000  avgt   10      642.721 ±    88.263   us/op
+MappingBenchmark.stream:gc.alloc.rate                 1000  avgt   10     2008.113 ±   260.490  MB/sec
+MappingBenchmark.stream:gc.alloc.rate.norm            1000  avgt   10  1344297.757 ±    16.795    B/op
+MappingBenchmark.stream:gc.count                      1000  avgt   10      213.000              counts
+MappingBenchmark.stream:gc.time                       1000  avgt   10      286.000                  ms
+
+Benchmark result is saved to <workdir>/wb-parser-main/perf/results/jmh.csv

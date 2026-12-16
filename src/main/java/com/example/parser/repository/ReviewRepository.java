@@ -7,6 +7,9 @@ import java.util.Optional;
 
 public interface ReviewRepository extends JpaRepository<Review, Long> {
 
+    java.util.List<Review> findBySourceAndProductIdAndExternalIdIn(
+            String source, String productId, java.util.Collection<String> ids);
+
     Optional<Review> findBySourceAndProductIdAndExternalId(
             String source,
             String productId,

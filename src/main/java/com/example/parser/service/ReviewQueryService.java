@@ -24,6 +24,9 @@ public class ReviewQueryService {
         this.parseJobRepository = parseJobRepository;
     }
 
+    @org.springframework.beans.factory.annotation.Value("${parser.baseline:false}")
+    private boolean baseline;
+
     @Transactional(readOnly = true)
     public List<ReviewResponse> getReviewsByJobId(
             Long jobId,
@@ -60,12 +63,11 @@ public class ReviewQueryService {
 
         // Сначала загружаем JPA-сущности и преобразуем их в DTO
         // в обычном потоке, пока действует транзакция.
-        List<ReviewResponse> reviews = reviewParseJobRepository
-                .findByParseJobId(jobId)
+        List<ReviewResponse> reviews = (baseline ? reviewParseJobRepository.lazyForBaseline(jobId)
+                : reviewParseJobRepository.findByParseJobId(jobId))
                 .stream()
                 .map(discovery -> ReviewResponse.from(discovery.getReview()))
-                .distinct()
-                .toList();
+                .collect(java.util.stream.Collectors.toCollection(java.util.ArrayList::new));
 
         // Создаём компаратор с учётом направления сортировки.
         // null всегда остаётся в конце списка.
@@ -96,10 +98,9 @@ public class ReviewQueryService {
             );
         }
 
-        // Параллельная сортировка DTO.
-        // JPA-сущности в параллельные потоки не передаются.
-        return reviews.parallelStream()
-                .sorted(comparator)
-                .toList();
+        if (baseline) return reviews.parallelStream().distinct().sorted(comparator).toList();
+        // Уникальность пары гарантирована ограничением uk_review_parse_job.
+        reviews.sort(comparator);
+        return reviews;
     }
 }
